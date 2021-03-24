@@ -1,1 +1,15 @@
-Microservices with Spring Boot and Spring Cloud
+Documenting what I have learned/practiced (Resource:udemy - Microservices with Spring Boot and Spring Cloud).
+
+I will be building a Spring Boot Restful WebService app which will create and get the details of user and posts.
+
+System set-up:
+1. Java 8
+2. IntelliJ IDEA 2020.3.3 (Ultimate Edition) 
+
+Following are the steps I have followed for building this spring boot application.
+
+Step 1: Project set-up
+1. Used Spring Initializr to generate the Maven project of Spring Boot version 2.4.4.
+2. Created a new repository in GitHub and added project in my local to the repo.
+3. Imported project into IntelliJ.
+4. Once the project is imported I checked the pom.xml to make sure I have all the dependencies needed for this application.

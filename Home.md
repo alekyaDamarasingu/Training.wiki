@@ -7,12 +7,12 @@ System set-up:
 2. IntelliJ IDEA 2020.3.3 (Ultimate Edition) 
 
 Following are the steps I have followed for building this spring boot application.
-
-Step 1: Project set-up
 1. Used Spring Initializr to generate the Maven project of Spring Boot version 2.4.4.
 2. Created a new repository in GitHub and added project in my local to the repo.
 3. Imported project into IntelliJ.
 4. Once the project is imported I checked the pom.xml to make sure I have all the dependencies needed for this application.
 
-Step 2: Get Method for user
+Points to be noted:
+* While creating to another resource within a resource, Resource and ControllerLinkBuilder has been used. I didn't find these in the spring boot version I am using.
+
 

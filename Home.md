@@ -13,6 +13,6 @@ Following are the steps I have followed for building this spring boot applicatio
 4. Once the project is imported I checked the pom.xml to make sure I have all the dependencies needed for this application.
 
 Points to be noted:
-* While creating to another resource within a resource, Resource and ControllerLinkBuilder has been used. I didn't find these in the spring boot version I am using.
+* While creating to another resource within a resource, Resource and ControllerLinkBuilder has been used. I didn't find these classes in the spring boot version I am using.
 
 

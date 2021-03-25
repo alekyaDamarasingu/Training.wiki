@@ -13,3 +13,6 @@ Step 1: Project set-up
 2. Created a new repository in GitHub and added project in my local to the repo.
 3. Imported project into IntelliJ.
 4. Once the project is imported I checked the pom.xml to make sure I have all the dependencies needed for this application.
+
+Step 2: Get Method for user
+
